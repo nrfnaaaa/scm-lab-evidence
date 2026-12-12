@@ -1,0 +1,8 @@
+**Q1. How do Issues and pull requests together support change control?**
+Issues and pull requests support change control by providing a structured way to manage, track, and review changes in a project. Issues are used to identify problems, suggest improvements, and assign tasks to team members. Pull requests are then used to propose changes to the code and allow other team members to review them before merging into the main branch. This ensures that every change is documented, reviewed, and approved before being implemented.
+
+**Q2. Why did the conflict in Part 4 happen, and how could a team reduce such conflicts?**
+The conflict in Part 4 happened because two team members made changes to the same part of a file in different branches. When Git tried to merge the changes, it could not automatically determine which version should be kept. A team can reduce such conflicts by communicating regularly, dividing tasks clearly, avoiding editing the same files simultaneously, pulling the latest changes before starting work, and merging changes frequently.
+
+**Q3. What would be lost if people merged straight into main without a pull request?**
+If people merged straight into the main branch without a pull request, the project would lose the opportunity for code review and approval before changes are implemented. There would also be less discussion, collaboration, and visibility of changes among team members. This could allow errors or incomplete code to enter the main branch, making the project more difficult to maintain and manage.

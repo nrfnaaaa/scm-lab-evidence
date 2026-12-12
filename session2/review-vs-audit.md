@@ -1,0 +1,3 @@
+# Review versus Audit
+
+A code review is a process where another person checks proposed changes in a pull request to identify mistakes and improve code quality. In my activity, I reviewed the traceability note template before merging it into the main branch. A formal configuration audit is a planned and independent check to ensure that the software meets its requirements (FCA) and that the actual product matches its documentation (PCA).
